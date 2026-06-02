@@ -1,0 +1,47 @@
+name:gauri sonekar
+website name :gauri hospital
+link1:https://www.drdhananjayware.com/cardiology-hospital-in-ahmednagar/
+link2:https://anandrishijihospital.com/services/
+link3:https://www.saideephospital.com/
+link4:https://swasthyahospital.com/
+
+
+home1:
+  menubar
+  slider
+ specialites
+ services
+ contact
+
+about:
+ menubar 
+ slider 
+ photos
+ videos
+ contact
+
+speciality:
+ menubar
+ slider
+ info
+ contact
+
+ services
+ menubar
+ slider 
+ avilable services info
+ contact
+
+Doctors:
+ menubar
+ slider
+ dr photos
+ doctors info with speciality
+ contact
+
+review:
+ menu 
+ slider 
+ review msg videos
+ counter
+ contact

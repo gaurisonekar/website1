@@ -1,0 +1,385 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.menubar{
+    width: 100%;
+    height: 100px;
+    background-color:#4c5a7d;
+    float: left;
+}
+.logo{
+        width: 25%;
+    height: 100px;
+    /* background-color:; */
+    float: left;
+background-size: cover;
+}
+.logo img{
+    margin-left: 10%;
+    margin-top: 5%;
+}
+.menu{
+     width: 60%;
+    height: 100px;
+    /* background-color: rgb(47, 4, 66); */
+    float: left;
+}
+.menu ul li{
+    display: inline-block;
+    margin-top: 20px;
+    margin-left:20px;
+}
+.menu a{
+    font-size: 18px;
+
+    color: white;
+    text-decoration: none;
+}
+.menu a:hover{
+    color: orange;
+}
+.btn{
+     width: 10%;
+    height: 100px;
+    /* background-color: rgb(47, 4, 66); */
+    float: left;
+
+}
+.btn button{
+    height: 50%;
+    width: 85%;
+    margin-top: 20px;
+    /* margin-left: 15px; */
+    border: 2px solid orange;
+}
+.btn1{
+        height: 100%;
+    width: 85px;
+    margin-top: 20px;
+    /* margin-left: 15px; */
+    border: 2px solid orange;
+
+}
+.btn button:hover{
+    background-color: orange;
+    color: white;
+}
+ @media (max-width:667px)
+ {
+.logo{
+    width: 50%;
+}
+.menu{
+    display: none;
+}
+.btn{
+    width: 50%;
+}
+.menubar btn{
+    display: none;
+} 
+} 
+.slider{
+    height: 300px;
+    width: 100%;
+    /* background-color: red; */
+    background-image: url(aboutpage.jpg);
+    background-size: cover;
+    float: left;
+}
+.blur{
+    height: 100%;
+    width: 100%;
+    float: left;
+        background-color:hsla(240,50%,10%,0.5);
+}
+.blur h1{
+    font-size: 40px;
+    color: white;
+    margin-left: 40%;
+    margin-top: 10%;
+}
+.blur p{
+    font-size: 20px;
+    color: white;
+    margin-left: 20%;
+    margin-top: 3%;
+}
+   /* about section start */
+   .about{
+         height:700px;
+    width: 100%;
+    float: left;
+    background-color:whitesmoke;
+   }
+   .about h1{
+    text-align: center;
+    font-size: 60px;
+    /* color: white; */
+    margin-top: 5%;
+   }
+   .about p{
+    text-align: center;
+    font-size: 23px;
+    color:grey;
+    margin-top: 3%;
+    margin-left: 10%;
+    margin-right: 10%;
+   }
+   .info1{
+    height: 45%;
+    width: 40%;
+    background-color:white;
+    margin-top: 5%;
+    margin-left: 5%;
+    float: left;
+   }
+   .infophoto{
+        height: 50%;
+    width: 40%;
+    background-color:white;
+    margin-top: 5%;
+    margin-right: 5%;
+    margin-left: 3%;
+    float: left;
+    background-image: url(about.jpg);
+    background-size: cover;
+   }
+   .btn4{
+    background-color:orange;
+    height: 50px;
+    width: 10%;
+    margin-left:5%;
+    margin-top: 2%;
+    background-color: grey;
+    border: 2px solid orange;
+    color: white;
+   }
+   /* about 1 done */
+.about2{
+             height:900px;
+    width: 100%;
+    float: left;
+    /* background-color:whitesmoke; */
+}
+   .infophoto2{
+        height: 50%;
+    width: 40%;
+    background-color:white;
+    margin-top: 5%;
+    margin-right: 5%;
+    margin-left: 3%;
+    float: left;
+    background-image: url(about_02.jpg);
+    background-size: cover;
+   }
+      .info2{
+    height: 45%;
+    width: 40%;
+    background-color:white;
+    margin-top: 5%;
+    margin-left: 5%;
+    float: left;
+      }
+         .btn5{
+    background-color:orange;
+    height: 50px;
+    width: 10%;
+    margin-left:5%;
+    margin-top: 2%;
+    background-color: grey;
+    border: 2px solid orange;
+    color: white;
+   }
+   .mission{
+    height: 450px;
+    width: 100%;
+    /* background-color: aqua; */
+    float: left;
+    margin-top: -25%;
+   }
+.m{
+    height: 90%;
+    width: 25%;
+    /* background-color: black; */
+    float: left;
+    margin-top: 5%;
+    margin-left: 7%;
+        box-shadow: 2px 2px 2px 2px whitesmoke;
+
+}
+.m h1{
+    color: black;
+    font-size: 40px;
+    margin-top: 5%;
+    margin-left: 5%;
+}
+.m p{
+    color:black;
+    font-size: 20px;
+    margin-top:2%;
+    margin-left:2%;
+}
+.vision{
+    height: 90%;
+    width: 25%;
+    /* background-color: black; */
+    float: left;
+    margin-top: 5%;
+    margin-left:5%;
+            box-shadow: 2px 2px 2px 2px whitesmoke;
+
+}
+.vision h1{
+    color: black;
+    font-size: 40px;
+    margin-top: 5%;
+    margin-left: 5%;
+}
+.vision p{
+    color: black;
+    font-size: 20px;
+    margin-top:2%;
+    margin-left: 5%;
+}
+.history{
+    height: 90%;
+    width: 25%;
+    /* background-color: black; */
+    float: left;
+    margin-top: 5%;
+    margin-left:5%;
+            box-shadow: 2px 2px 2px 2px whitesmoke;
+
+}
+.history h1{
+    color:black;
+    font-size: 40px;
+    margin-top: 5%;
+    margin-left: 5%;
+}
+.history p{
+    color:black;
+    font-size: 20px;
+    margin-top:2%;
+    margin-left: 5%;
+}
+/* testamonial star */
+.test{
+    height: 600px;
+    width: 100%;
+    background-color: aqua;
+    float: left;
+    background-image:url(test.jpg);
+    background-size: cover;
+}
+.blur3{
+    height: 100%;
+    width: 100%;
+    background-color: hsla(240,50%,10%,0.7);
+    float: left;
+}
+.blur3 h1{
+color: white;
+font-size: 50px;
+margin-top: 5%;
+margin-left: 40%;
+}
+.blur3 p{
+color:grey;
+font-size: 20px;
+margin-top: 3%;
+margin-left: 20%;
+}
+.tphoto{
+    height:70px;
+    width: 70px;
+    /* background-color: antiquewhite; */
+    border-radius: 50%;
+    float: left;
+    margin-top:2%;
+margin-left: 45%;
+background-image: url(test1.png);
+background-size: cover;
+}
+.sup{
+    height: 150px;
+    width: 550px;
+    background-color:black;
+    float: left;
+    margin-top:3%;
+    margin-left: 28%;
+}
+.sup h2{
+    color:white;
+    font-size: 25px;
+    margin-left: 25%;
+    margin-top: 3%;
+}
+.sup p{
+    color:white;
+    font-size: 18px;
+    margin-left: 7%;
+    margin-top: 7%;
+}
+.logo2{
+    height: 250px;
+    width: 100%;
+    float: left;
+    background-color:orange;
+    margin-top: 8%;
+    /* background-image: url(logo_2.png); */
+    background-size: cover;
+}
+.footer{
+    height: 450px;
+    width: 100%;
+    background-image: url(demo6.jpg);
+    float: left;
+    /* margin-top: 5%; */
+    background-size: cover;
+}
+.aboutus{
+    height: 250px;
+    width: 30%;
+    /* background-color: red;            */
+    float: left;
+    margin-top: 7%;
+    margin-left: 3%;
+}
+.aboutus h1{
+    color: white;
+    font-size: 30px;
+    margin-left: 2%;
+}.aboutus p{
+    color: white;
+    margin-left: 0%;
+    margin-top: 5%;
+}
+.infolink{
+    height: 250px;
+    width: 80%;
+    /* background-color: rgb(72, 32, 193); */
+    float: left;
+    margin-top: -55%;
+        margin-left: 450px;
+
+}
+.con{
+    height: 250px;
+    width: 70%;
+    /* background-color: rgb(138, 10, 57); */
+    float: left;
+    margin-top: -65%;
+        margin-left: 800px;
+} 
+.black{
+    height: 70px;
+    width: 100%;
+    background-color: black;
+    float: left;
+    margin-top: 5%;
+}
+
+

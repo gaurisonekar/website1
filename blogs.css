@@ -1,0 +1,431 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.menubar{
+    width: 100%;
+    height: 100px;
+    background-color:#4c5a7d;
+    float: left;
+}
+.logo{
+        width: 25%;
+    height: 100px;
+    /* background-color:; */
+    float: left;
+background-size: cover;
+}
+.logo img{
+    margin-left: 10%;
+    margin-top: 5%;
+}
+.menu{
+     width: 60%;
+    height: 100px;
+    /* background-color: rgb(47, 4, 66); */
+    float: left;
+}
+.menu ul li{
+    display: inline-block;
+    margin-top: 20px;
+    margin-left:20px;
+}
+.menu a{
+    font-size: 18px;
+
+    color: white;
+    text-decoration: none;
+}
+.menu a:hover{
+    color: orange;
+}
+.btn{
+     width: 10%;
+    height: 100px;
+    /* background-color: rgb(47, 4, 66); */
+    float: left;
+
+}
+.btn button{
+    height: 50%;
+    width: 85%;
+    margin-top: 20px;
+    /* margin-left: 15px; */
+    border: 2px solid orange;
+}
+.btn1{
+        height: 100%;
+    width: 85px;
+    margin-top: 20px;
+    /* margin-left: 15px; */
+    border: 2px solid orange;
+
+}
+.btn button:hover{
+    background-color: orange;
+    color: white;
+}
+ @media (max-width:667px)
+ {
+.logo{
+    width: 50%;
+}
+.menu{
+    display: none;
+}
+.btn{
+    width: 50%;
+}
+.menubar btn{
+    display: none;
+} 
+} 
+.slider{
+    height: 300px;
+    width: 100%;
+    /* background-color: red; */
+    background-image: url(aboutpage.jpg);
+    background-size: cover;
+    float: left;
+}
+.blur{
+    height: 100%;
+    width: 100%;
+    float: left;
+        background-color:hsla(240,50%,10%,0.5);
+}
+.blur h1{
+    font-size: 40px;
+    color: white;
+    margin-left: 40%;
+    margin-top: 10%;
+}
+.blur p{
+    font-size: 20px;
+    color: white;
+    margin-left: 20%;
+    margin-top: 3%;
+}
+/* p section */
+.pra{
+    height: 200px;
+    width: 100%;
+    /* background-color: aqua; */
+    float: left;
+}
+.pra p{
+    font-size: 20px;
+    color: grey;
+    margin-left: 15%;
+    margin-top: 5%;
+    margin-right: 15%;
+    text-align: center;
+}
+/* blogs start */
+.blog{
+    height: 600px;
+    width: 100%;
+    /* background-color:red; */
+    margin-top: 15%;
+    float: left;
+}
+.blog1{
+    height: 100%;
+    width: 30%;
+    background-color:whitesmoke;
+    float: left;
+    margin-left: 3%;
+}
+.photo1{
+    width: 100%;
+    height: 70%;
+    background-color: violet;
+    background-image: url(course\ engginering.jpg);
+    background-size: cover;
+}
+.info1{
+    height: 25%;
+    width: 100%;
+    /* background-color: #4c5a7d; */
+    float: left;
+    border: 1px solid aquamarine;
+}
+.info1 h1{
+    color:black;
+    /* font-size: 30px; */
+    margin-left: 5%;
+    margin-top: 5%;
+}
+.info1 h1:hover{
+    color: orange;
+}
+.info1 p{
+    color:black;
+    /* font-size: 30px; */
+    margin-left: 5%;
+    margin-top: 5%;
+}
+
+
+.blog2{
+    height: 100%;
+    width: 30%;
+    background-color:whitesmoke;
+    float: left;
+    margin-left: 3%;
+}
+.photo2{
+    width: 100%;
+    height: 70%;
+    /* background-color: violet; */
+    background-image: url(course\ fation.jpg);
+    background-size: cover;
+}
+.info2{
+    height: 25%;
+    width: 100%;
+    /* background-color: #4c5a7d; */
+    float: left;
+    border: 1px solid aquamarine;
+}
+.info2 h1{
+    color:black;
+    /* font-size: 30px; */
+    margin-left: 5%;
+    margin-top: 5%;
+}
+.info2 h1:hover{
+    color: orange;
+}
+.info2 p{
+    color:black;
+    /* font-size: 30px; */
+    margin-left: 5%;
+    margin-top: 5%;
+}
+
+.blog3{
+    height: 100%;
+    width: 30%;
+    background-color:whitesmoke;
+    float: left;
+    margin-left: 3%;
+}
+.photo3{
+    width: 100%;
+    height: 70%;
+    /* background-color: violet; */
+    background-image: url(course\ biotech.jpg);
+    background-size: cover;
+}
+.info3{
+    height: 25%;
+    width: 100%;
+    /* background-color: #4c5a7d; */
+    float: left;
+    border: 1px solid aquamarine;
+}
+.info3 h1{
+    color:black;
+    /* font-size: 30px; */
+    margin-left: 5%;
+    margin-top: 5%;
+}
+.info3 h1:hover{
+    color: orange;
+}
+.info3 p{
+    color:black;
+    /* font-size: 30px; */
+    margin-left: 5%;
+    margin-top: 5%;
+}
+
+/* blog2 */
+.blogs2{
+    height: 600px;
+    width: 100%;
+    /* background-color:red; */
+    margin-top:5%;
+    float: left;
+}
+.blog4{
+    height: 100%;
+    width: 30%;
+    background-color:whitesmoke;
+    float: left;
+    margin-left: 3%;
+}
+.photo4{
+    width: 100%;
+    height: 70%;
+    /* background-color: violet; */
+    background-image: url(course\ financ.jpg);
+    background-size: cover;
+}
+.info4{
+    height: 25%;
+    width: 100%;
+    /* background-color: #4c5a7d; */
+    float: left;
+    border: 1px solid aquamarine;
+}
+.info4 h1{
+    color:black;
+    /* font-size: 30px; */
+    margin-left: 5%;
+    margin-top: 5%;
+}
+.info4 h1:hover{
+    color: orange;
+}
+.info4 p{
+    color:black;
+    /* font-size: 30px; */
+    margin-left: 5%;
+    margin-top: 5%;
+}
+
+
+.blog5{
+    height: 100%;
+    width: 30%;
+    background-color:whitesmoke;
+    float: left;
+    margin-left: 3%;
+}
+.photo5{
+    width: 100%;
+    height: 70%;
+    /* background-color: violet; */
+    background-image: url(course\ medical.jpg);
+    background-size: cover;
+}
+.info5{
+    height: 25%;
+    width: 100%;
+    /* background-color: #4c5a7d; */
+    float: left;
+    border: 1px solid aquamarine;
+}
+.info5 h1{
+    color:black;
+    /* font-size: 30px; */
+    margin-left: 5%;
+    margin-top: 5%;
+}
+.info5 h1:hover{
+    color: orange;
+}
+.info5 p{
+    color:black;
+    /* font-size: 30px; */
+    margin-left: 5%;
+    margin-top: 5%;
+}
+
+.blog6{
+    height: 100%;
+    width: 30%;
+    background-color:whitesmoke;
+    float: left;
+    margin-left: 3%;
+}
+.photo6{
+    width: 100%;
+    height: 70%;
+    /* background-color: violet; */
+    background-image: url(course\ hotel\ mang.jpg);
+    background-size: cover;
+}
+.info6{
+    height: 25%;
+    width: 100%;
+    /* background-color: #4c5a7d; */
+    float: left;
+    border: 1px solid aquamarine;
+}
+.info6 h1{
+    color:black;
+    /* font-size: 30px; */
+    margin-left: 5%;
+    margin-top: 5%;
+}
+.info6 h1:hover{
+    color: orange;
+}
+.info6 p{
+    color:black;
+    /* font-size: 30px; */
+    margin-left: 5%;
+    margin-top: 5%;
+}
+.btn{
+    height: 50px;
+    width: 100px;
+    margin-left: 10%;
+    margin-top: 5%
+}
+.btn:hover{
+    background-color: orange;
+    border: none;
+}
+.logo2{
+    height: 250px;
+    width: 100%;
+    float: left;
+    background-color:orange;
+    margin-top: 8%;
+    /* background-image: url(logo_2.png); */
+    background-size: cover;
+}
+
+.footer{
+    height: 450px;
+    width: 100%;
+    background-image: url(demo6.jpg);
+    float: left;
+    /* margin-top: 5%; */
+    background-size: cover;
+}
+.aboutus{
+    height: 250px;
+    width: 30%;
+    /* background-color: red;            */
+    float: left;
+    margin-top: 7%;
+    margin-left: 3%;
+}
+.aboutus h1{
+    color: white;
+    font-size: 30px;
+    margin-left: 2%;
+}.aboutus p{
+    color: white;
+    margin-left: 0%;
+    margin-top: 5%;
+}
+.infolink{
+    height: 250px;
+    width: 80%;
+    /* background-color: rgb(72, 32, 193); */
+    float: left;
+    margin-top: -55%;
+        margin-left: 450px;
+
+}
+.con{
+    height: 250px;
+    width: 70%;
+    /* background-color: rgb(138, 10, 57); */
+    float: left;
+    margin-top: -65%;
+        margin-left: 800px;
+} 
+.black{
+    height: 70px;
+    width: 100%;
+    background-color: black;
+    float: left;
+    margin-top: 5%;
+}
